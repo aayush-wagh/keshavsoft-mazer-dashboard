@@ -39,6 +39,7 @@ npm test              # unit tests for the data helpers
 | Dashboard | `src/index.html`, `src/assets/js/pages/dashboard.js` | Rebuilt on Mazer's card and grid markup and bound to the API. Details below. |
 | Invoices page | `src/invoices.html`, `src/assets/js/pages/invoices.js`, `src/sidebar-items.json` | New page with search, status filter and sortable columns, plus a sidebar link. |
 | Page styles | `src/assets/scss/pages/dashboard.scss` | Tabular figures, KPI type, meter bars, sort buttons, press feedback, phone table layout, reduced-motion overrides. |
+| Frosted header | `src/layouts/master.html`, `src/assets/scss/layouts/_header.scss`, `src/assets/static/js/components/header.js` | Sticky top bar for every page that uses the main layout. Details under design decisions. |
 | Deploy | `.github/workflows/demo.yml` | Runs the tests, builds, and publishes `dist/` to the `gh-pages` branch. |
 
 I left Mazer's component demo pages and the sidebar entries for them in place. The horizontal and RTL layout demos still load the original static `dashboard.js`, so that file stays too.
@@ -98,7 +99,9 @@ At phone widths, both invoice tables put the customer under the invoice number a
 
 Figures use tabular numerals so columns of amounts line up, and the large KPI numbers get slightly tighter letter-spacing. The system font replaces Nunito, which also removes a font download.
 
-Buttons and sort headers scale down slightly while pressed. With `prefers-reduced-motion`, chart animation, press feedback and the skeleton shimmer all turn off.
+The top bar works like an iOS navigation bar. It's clear while the page heading is in view. Once content scrolls under it, it turns into a translucent blurred surface (`backdrop-filter`) with a hairline shadow instead of a fixed border. After the large heading scrolls away, a compact page title fades into the bar. A scroll listener and an `IntersectionObserver` drive this. With `prefers-reduced-transparency` or `prefers-contrast: more`, the bar becomes solid.
+
+Buttons and sort headers scale down slightly while pressed. With `prefers-reduced-motion`, chart animation, press feedback, the skeleton shimmer and the header's fade all turn off.
 
 I didn't add any dependencies. ApexCharts, Bootstrap and Bootstrap Icons already ship with Mazer, and the tests use Node's built-in `node:test`.
 

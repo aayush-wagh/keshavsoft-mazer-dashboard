@@ -1,0 +1,65 @@
+// Frosted app bar. It stays clear over the page heading; once content scrolls
+// under it, a translucent material fades in, and the page title appears after
+// the large heading has gone. header.js toggles .is-scrolled and .show-title.
+#main > .app-header {
+    position: sticky;
+    top: 0;
+    z-index: 5; // under the mobile sidebar (10) and its backdrop (9)
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 3.25rem;
+    margin: -2rem -2rem 1rem; // reach past #main's padding so the material spans edge to edge
+    padding: 0.5rem 2rem;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, backdrop-filter 0.2s ease;
+
+    &.is-scrolled {
+        background-color: rgba(var(--bs-body-bg-rgb), 0.72);
+        backdrop-filter: saturate(180%) blur(20px);
+        -webkit-backdrop-filter: saturate(180%) blur(20px);
+        box-shadow: 0 1px 0 rgba(var(--bs-body-color-rgb), 0.08); // hairline only while content is underneath
+    }
+}
+
+.app-header-title {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    opacity: 0;
+    transform: translateY(0.25rem);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+// Not `.show-title &`: app-dark.scss nests all of Mazer under html[data-bs-theme="dark"],
+// which would put that wrapper after .show-title and never match.
+.app-header.show-title .app-header-title {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    #main > .app-header.is-scrolled {
+        background-color: rgb(var(--bs-body-bg-rgb));
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
+}
+
+@media (prefers-contrast: more) {
+    #main > .app-header.is-scrolled {
+        background-color: rgb(var(--bs-body-bg-rgb));
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        box-shadow: 0 1px 0 var(--bs-body-color);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #main > .app-header,
+    .app-header-title {
+        transition: none;
+    }
+
+    .app-header-title {
+        transform: none;
+    }
+}
