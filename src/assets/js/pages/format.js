@@ -48,3 +48,8 @@ export function sortOrders(orders, key, dir = "asc") {
     return sign * (typeof x === "number" ? x - y : String(x).localeCompare(String(y)))
   })
 }
+
+// Mazer's bg-light-* badges; the label is always shown, so status never relies on colour alone.
+const statusClass = { Paid: "success", Pending: "warning", Overdue: "danger", Refunded: "secondary" }
+export const statusBadge = (status) =>
+  `<span class="badge bg-light-${statusClass[status] || "secondary"}">${escapeHtml(status)}</span>`
