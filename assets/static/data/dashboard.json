@@ -1,0 +1,537 @@
+{
+  "company": "KeshavSoft Sales",
+  "currency": "INR",
+  "generatedAt": "2026-12-10T18:30:00+05:30",
+  "kpis": [
+    {
+      "key": "revenue",
+      "label": "Revenue (30 days)",
+      "value": 1921100,
+      "previous": 1709200,
+      "format": "currency",
+      "icon": "currency-rupee",
+      "color": "blue"
+    },
+    {
+      "key": "orders",
+      "label": "Invoices raised",
+      "value": 312,
+      "previous": 287,
+      "format": "number",
+      "icon": "receipt",
+      "color": "purple"
+    },
+    {
+      "key": "customers",
+      "label": "Active customers",
+      "value": 128,
+      "previous": 131,
+      "format": "number",
+      "icon": "people-fill",
+      "color": "green"
+    },
+    {
+      "key": "aov",
+      "label": "Avg invoice value",
+      "value": 6157,
+      "previous": 5955,
+      "format": "currency",
+      "icon": "graph-up-arrow",
+      "color": "red"
+    }
+  ],
+  "revenue": {
+    "7d": {
+      "labels": [
+        "4 Dec",
+        "5 Dec",
+        "6 Dec",
+        "7 Dec",
+        "8 Dec",
+        "9 Dec",
+        "10 Dec"
+      ],
+      "values": [
+        82800,
+        90500,
+        53600,
+        64700,
+        83700,
+        76600,
+        81100
+      ]
+    },
+    "30d": {
+      "labels": [
+        "11 Nov",
+        "12 Nov",
+        "13 Nov",
+        "14 Nov",
+        "15 Nov",
+        "16 Nov",
+        "17 Nov",
+        "18 Nov",
+        "19 Nov",
+        "20 Nov",
+        "21 Nov",
+        "22 Nov",
+        "23 Nov",
+        "24 Nov",
+        "25 Nov",
+        "26 Nov",
+        "27 Nov",
+        "28 Nov",
+        "29 Nov",
+        "30 Nov",
+        "1 Dec",
+        "2 Dec",
+        "3 Dec",
+        "4 Dec",
+        "5 Dec",
+        "6 Dec",
+        "7 Dec",
+        "8 Dec",
+        "9 Dec",
+        "10 Dec"
+      ],
+      "values": [
+        68100,
+        55700,
+        55600,
+        45300,
+        41200,
+        49000,
+        62600,
+        64500,
+        57500,
+        59800,
+        55700,
+        49400,
+        65200,
+        71200,
+        67900,
+        55200,
+        73300,
+        75500,
+        35800,
+        81200,
+        64400,
+        60400,
+        73600,
+        82800,
+        90500,
+        53600,
+        64700,
+        83700,
+        76600,
+        81100
+      ]
+    },
+    "12m": {
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "values": [
+        1045000,
+        1121000,
+        1314000,
+        1386000,
+        1476000,
+        1454000,
+        1396000,
+        1645000,
+        1594000,
+        1758000,
+        1676000,
+        1921100
+      ]
+    }
+  },
+  "salesByCategory": [
+    {
+      "name": "Software licences",
+      "value": 742000
+    },
+    {
+      "name": "AMC & support",
+      "value": 468000
+    },
+    {
+      "name": "Cloud hosting",
+      "value": 315000
+    },
+    {
+      "name": "Hardware",
+      "value": 214000
+    },
+    {
+      "name": "Training",
+      "value": 182100
+    }
+  ],
+  "topProducts": [
+    {
+      "name": "Billing Pro (annual)",
+      "sku": "KS-BP-12",
+      "units": 86,
+      "revenue": 412800
+    },
+    {
+      "name": "GST Filing Add-on",
+      "sku": "KS-GST-01",
+      "units": 142,
+      "revenue": 213000
+    },
+    {
+      "name": "Inventory Manager",
+      "sku": "KS-INV-12",
+      "units": 41,
+      "revenue": 184500
+    },
+    {
+      "name": "Cloud backup 100 GB",
+      "sku": "KS-CB-100",
+      "units": 120,
+      "revenue": 96000
+    },
+    {
+      "name": "On-site training (day)",
+      "sku": "KS-TRN-D",
+      "units": 12,
+      "revenue": 72000
+    }
+  ],
+  "orders": [
+    {
+      "id": "INV-2026-1480",
+      "customer": "Sharma Traders",
+      "date": "2026-12-10",
+      "amount": 10000,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1479",
+      "customer": "Iyer & Sons",
+      "date": "2026-12-10",
+      "amount": 12500,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1478",
+      "customer": "Mehta Pharma",
+      "date": "2026-12-09",
+      "amount": 17650,
+      "status": "Paid",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1477",
+      "customer": "Gupta Textiles",
+      "date": "2026-12-08",
+      "amount": 2850,
+      "status": "Paid",
+      "paymentMode": "Cheque"
+    },
+    {
+      "id": "INV-2026-1476",
+      "customer": "Bose Printing Works",
+      "date": "2026-12-07",
+      "amount": 15200,
+      "status": "Paid",
+      "paymentMode": "Card"
+    },
+    {
+      "id": "INV-2026-1475",
+      "customer": "Mehta Pharma",
+      "date": "2026-12-07",
+      "amount": 10300,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1474",
+      "customer": "Gupta Textiles",
+      "date": "2026-12-06",
+      "amount": 1500,
+      "status": "Refunded",
+      "paymentMode": "Cheque"
+    },
+    {
+      "id": "INV-2026-1473",
+      "customer": "Chatterjee Books",
+      "date": "2026-12-05",
+      "amount": 11150,
+      "status": "Pending",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1472",
+      "customer": "Joshi Hardware",
+      "date": "2026-12-04",
+      "amount": 3550,
+      "status": "Pending",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1471",
+      "customer": "Patel Distributors",
+      "date": "2026-12-04",
+      "amount": 3350,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1470",
+      "customer": "Iyer & Sons",
+      "date": "2026-12-03",
+      "amount": 2900,
+      "status": "Paid",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1469",
+      "customer": "Fernandes Hotels",
+      "date": "2026-12-02",
+      "amount": 8200,
+      "status": "Paid",
+      "paymentMode": "Card"
+    },
+    {
+      "id": "INV-2026-1468",
+      "customer": "Fernandes Hotels",
+      "date": "2026-12-01",
+      "amount": 4350,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1467",
+      "customer": "Pillai Exports",
+      "date": "2026-12-01",
+      "amount": 4700,
+      "status": "Overdue",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1466",
+      "customer": "Sharma Traders",
+      "date": "2026-11-30",
+      "amount": 3400,
+      "status": "Paid",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1465",
+      "customer": "Bose Printing Works",
+      "date": "2026-11-29",
+      "amount": 2700,
+      "status": "Refunded",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1464",
+      "customer": "Chatterjee Books",
+      "date": "2026-11-28",
+      "amount": 5400,
+      "status": "Refunded",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1463",
+      "customer": "Nair Logistics",
+      "date": "2026-11-28",
+      "amount": 10950,
+      "status": "Refunded",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1462",
+      "customer": "Chatterjee Books",
+      "date": "2026-11-27",
+      "amount": 15650,
+      "status": "Pending",
+      "paymentMode": "Cheque"
+    },
+    {
+      "id": "INV-2026-1461",
+      "customer": "Bose Printing Works",
+      "date": "2026-11-26",
+      "amount": 3800,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1460",
+      "customer": "Kapoor Retail",
+      "date": "2026-11-25",
+      "amount": 2400,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1459",
+      "customer": "Sharma Traders",
+      "date": "2026-11-25",
+      "amount": 7500,
+      "status": "Paid",
+      "paymentMode": "Cheque"
+    },
+    {
+      "id": "INV-2026-1458",
+      "customer": "Mehta Pharma",
+      "date": "2026-11-24",
+      "amount": 4250,
+      "status": "Paid",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1457",
+      "customer": "Joshi Hardware",
+      "date": "2026-11-23",
+      "amount": 16100,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1456",
+      "customer": "Rao Constructions",
+      "date": "2026-11-22",
+      "amount": 3000,
+      "status": "Paid",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1455",
+      "customer": "Rao Constructions",
+      "date": "2026-11-22",
+      "amount": 2150,
+      "status": "Pending",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1454",
+      "customer": "Reddy Agro Foods",
+      "date": "2026-11-21",
+      "amount": 4150,
+      "status": "Pending",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1453",
+      "customer": "Reddy Agro Foods",
+      "date": "2026-11-20",
+      "amount": 5750,
+      "status": "Pending",
+      "paymentMode": "Card"
+    },
+    {
+      "id": "INV-2026-1452",
+      "customer": "Chatterjee Books",
+      "date": "2026-11-19",
+      "amount": 2500,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1451",
+      "customer": "Iyer & Sons",
+      "date": "2026-11-19",
+      "amount": 16750,
+      "status": "Pending",
+      "paymentMode": "Card"
+    },
+    {
+      "id": "INV-2026-1450",
+      "customer": "Desai Electricals",
+      "date": "2026-11-18",
+      "amount": 3850,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1449",
+      "customer": "Nair Logistics",
+      "date": "2026-11-17",
+      "amount": 4000,
+      "status": "Paid",
+      "paymentMode": "Card"
+    },
+    {
+      "id": "INV-2026-1448",
+      "customer": "Nair Logistics",
+      "date": "2026-11-16",
+      "amount": 1600,
+      "status": "Paid",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1447",
+      "customer": "Malhotra Garments",
+      "date": "2026-11-16",
+      "amount": 20900,
+      "status": "Overdue",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1446",
+      "customer": "Bose Printing Works",
+      "date": "2026-11-15",
+      "amount": 5300,
+      "status": "Overdue",
+      "paymentMode": "Cheque"
+    },
+    {
+      "id": "INV-2026-1445",
+      "customer": "Kulkarni Engineering",
+      "date": "2026-11-14",
+      "amount": 10850,
+      "status": "Refunded",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1444",
+      "customer": "Verma Auto Parts",
+      "date": "2026-11-13",
+      "amount": 22900,
+      "status": "Paid",
+      "paymentMode": "NEFT"
+    },
+    {
+      "id": "INV-2026-1443",
+      "customer": "Sharma Traders",
+      "date": "2026-11-13",
+      "amount": 3600,
+      "status": "Paid",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "INV-2026-1442",
+      "customer": "Chatterjee Books",
+      "date": "2026-11-12",
+      "amount": 2700,
+      "status": "Paid",
+      "paymentMode": "Card"
+    },
+    {
+      "id": "INV-2026-1441",
+      "customer": "Nair Logistics",
+      "date": "2026-11-11",
+      "amount": 13600,
+      "status": "Paid",
+      "paymentMode": "Card"
+    }
+  ]
+}
