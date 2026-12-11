@@ -9,6 +9,11 @@
     "icon": "grid-fill"
   },
   {
+    "name": "Invoices",
+    "url": "invoices.html",
+    "icon": "receipt"
+  },
+  {
     "name": "Components",
     "key": "component",
     "icon": "stack",

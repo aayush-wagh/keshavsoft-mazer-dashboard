@@ -80,6 +80,13 @@ html[data-bs-theme="dark"] .progress.meter { // beat Mazer's dark .progress rule
     }
 }
 
+// Phones: keep invoice, amount and status on screen without sideways scrolling.
+@media (max-width: 575.98px) {
+    .table-lg > :not(caption) > * > * {
+        padding: 0.75rem 0.5rem;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .btn,
     .sort-btn {

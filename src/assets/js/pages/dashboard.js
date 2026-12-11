@@ -137,11 +137,13 @@ function renderRecentOrders(orders) {
     .map(
       (o) => `
       <tr>
-        <td><a href="orders.html?q=${encodeURIComponent(o.id)}" class="fw-bold text-nowrap">${escapeHtml(o.id)}</a></td>
-        <td>${escapeHtml(o.customer)}</td>
+        <td><a href="invoices.html?q=${encodeURIComponent(o.id)}" class="fw-bold text-nowrap">${escapeHtml(o.id)}</a>
+            <small class="d-block d-sm-none text-muted">${escapeHtml(o.customer)}</small></td>
+        <td class="d-none d-sm-table-cell">${escapeHtml(o.customer)}</td>
         <td class="d-none d-md-table-cell text-nowrap">${formatDate(o.date)}</td>
-        <td class="text-end tabular text-nowrap">${formatINR(o.amount)}</td>
-        <td>${statusBadge(o.status)}</td>
+        <td class="text-end tabular text-nowrap">${formatINR(o.amount)}
+            <span class="d-block d-sm-none mt-1">${statusBadge(o.status)}</span></td>
+        <td class="d-none d-sm-table-cell">${statusBadge(o.status)}</td>
       </tr>`
     )
     .join("")
