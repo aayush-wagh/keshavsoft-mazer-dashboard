@@ -19,9 +19,21 @@
     min-width: 0;
 }
 
-// Bootstrap Icons sit on a "sub" baseline globally; centre them in the stat tile.
-.stats-icon .bi::before {
-    vertical-align: middle;
+// Mazer's stat tiles were drawn for Iconly. Bootstrap Icons get a global 1rem box
+// (.bi in components/_icons.scss) that the tile's 1.7rem glyph spills out of toward
+// the bottom-right, so size the box to the glyph and let the tile's flexbox centre it.
+// app-dark.css re-emits that rule as `html[data-bs-theme=dark] .bi` (0,2,1) and loads
+// after this file, so this selector needs (0,2,2) to win in both themes.
+html .stats-icon i.bi {
+    display: block;
+    width: auto;
+    height: auto;
+    line-height: 1;
+
+    &::before {
+        display: block;
+        vertical-align: 0;
+    }
 }
 
 .chart-box {
